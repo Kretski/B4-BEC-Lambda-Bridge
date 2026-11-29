@@ -51,9 +51,18 @@ the magnitude of (P) with the sign of (G). This matches neither prescription; nu
   This is a conversion of a published external interval, not an independent measurement by this project, and not a confirmation of the model.
   The number of events (83) is as recorded in convention_check.py; not verified against the LVK paper.
 - Photon sector: Lambda_gamma <~ 1e-53 m^2 from Fermi-LAT gamma-ray-burst timing (Paper I, as recorded in convention_check.py).
-  Order-of-magnitude cross-check: E_QG,2 ~ 1e11 GeV gives (hbar c/E_QG)^2 ~ 1e-54..1e-53 m^2 (value of E_QG,2 recalled from the literature, to be confirmed,
-  including the bound for the superluminal sign). The mapping is Lambda_gamma = -s (hbar c/E_QG)^2 for E^2 = p^2 c^2 [1 - s (E/E_QG)^2].
-- The ~41 orders between the two bounds reflect the E^2 D scaling of the effect (GeV photons vs ~1e-12 eV gravitons), not a contradiction.
+  **Superseded by N4 (2026-11-29, `N4_PHOTON_BOUNDS_SOURCE_CHECK_v0.2.md`); the line above is kept as the historical record.** Current photon bounds, by sign:
+  - Lambda_gamma < 0 (subluminal): |Lambda_gamma| <~ 1e-56 m^2 (time of flight, GRB 221009A, LHAASO);
+  - Lambda_gamma > 0 (superluminal): Lambda_gamma <~ 8e-65 m^2 (photon splitting, model-dependent), or <~ 2.4e-62 m^2 (photon decay threshold, assumes no electron LIV).
+  - Not a joint confidence interval.
+  Order-of-magnitude cross-check: E_QG,2 ~ 1e11 GeV gives (hbar c/E_QG)^2 ~ 1e-54..1e-53 m^2. The sign-specific Fermi bounds are documented in N4;
+  this historical cross-check refers only to the previously recorded order of magnitude. The mapping is Lambda_gamma = -s (hbar c/E_QG)^2 for E^2 = p^2 c^2 [1 - s (E/E_QG)^2]
+  (confirmed against the sources' own Eq. 1 in N4).
+- Orders of magnitude between the GW interval and the current photon bounds (updated after N4; the earlier "~41 orders" used the outdated photon number):
+  - Lambda < 0: |Lambda_GW| bound 2.4e-11 m^2 vs |Lambda_gamma| <~ 1e-56 m^2 (time of flight): about 45 orders;
+  - Lambda > 0: Lambda_GW bound 7.4e-12 m^2 vs Lambda_gamma <~ 8e-65 m^2 (photon splitting, model-dependent): about 53 orders.
+  These compare bounds from different physical sectors. The gap reflects the E^2 D scaling of the effect (TeV-PeV photons vs ~1e-12 eV gravitons),
+  is not a contradiction, and is not evidence for or against a universal Lambda across sectors.
   Consequence: an observable GW effect near current sensitivity requires Lambda_GW >> Lambda_gamma; none of the UV candidates tested so far produces
   a sector dependence (phi, psi are not identified with photon and graviton).
 
