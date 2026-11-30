@@ -1,0 +1,30 @@
+N3 symbolic audit -- spec N3_H_BRIDGE_SYMBOLIC_SPEC_v0.4.md -- sympy 1.14.0 -- seed 20261130
+========================================================================
+S0 plain-BEC limit c4->0, M->m gives hbar^2/(4 m^2 c^2): True; (xi^2/4)(1+Q) == hbar^2/(4M^2c^2)+2c4 hbar^2 M: True  -> PASS
+S1 band expansion: p^2 coeff = (Omega*m - 2*hbar**2*k_R**2)/(2*Omega*m**2); == 1/(2M): True; m/M = 1-1/x: True
+   p^4 coeff = hbar**4*k_R**4/(Omega**3*m**4); == 4E_R^2/(m^2 Omega^3): True; constant/odd terms zero: True  -> PASS
+S2 8gnM^2c4 == (gamma/2)/(x(x-1)^2): True; spot ['0', '0', '0', '0', '0']  -> PASS
+S3 single-band: k^2 coeff of E^2/hbar^2 == gn/M: True; k^4/(hbar^2 c^2) == (xi^2/4)(1+Q): True  -> PASS
+   Lambda_1band = hbar**2*(8*M**2*c_4*g*n + 1)/(4*M*g*n)
+S4 dimensions: every term of Lambda_disp in m^2: True; c4 in energy/momentum^4: True  -> PASS
+S5a Psi0 = sqrt(n)(1,-1)/sqrt2 solves stationary GP with mu = E_R - Omega/2 + gn: True  -> PASS
+BdG L(k) built (Nambu order u_up, u_dn, v_up, v_dn).
+   characteristic polynomial P(omega,k): 17 terms [0.1s]
+S5b Goldstone det L(0) = 0: True; P(w,k) = P(-w,-k): True  -> PASS
+S5 lowest order of P(omega(k),k) in k: k^2 [0.2s]
+   alpha1^2 root: g*n*(Omega*m - 2*hbar**2*k_R**2)/(Omega*m**2)   [in E_R/m: (gamma*x - gamma)/x]  -> positive
+S5c alpha2 = 0 + (0)*alpha1 ; alpha2 == 0: True [0.3s]
+   c^2_2band = alpha1^2 = g*n*(Omega*m - 2*hbar**2*k_R**2)/(Omega*m**2)
+   Delta c^2 = c^2_2band - gn/M = 0  (zero: True)
+   Delta c^2 / (E_R/m) = 0
+   Lambda_2band = 2 alpha3/alpha1 = -hbar**2*(-Omega**4*m**2 + 4*Omega**3*hbar**2*k_R**2*m + 4*Omega**2*g*hbar**2*k_R**2*m*n - 4*Omega**2*hbar**4*k_R**4 + 8*Omega*g**2*hbar**2*k_R**2*m*n**2 - 16*Omega*g*hbar**4*k_R**4*n - 16*g**2*hbar**4*k_R**4*n**2)/(4*Omega**3*g*m**2*n*(Omega*m - 2*hbar**2*k_R**2)) + (0)*alpha1
+   Delta Lambda = Lambda_2band - Lambda_1band = -hbar**4*k_R**2*(Omega + 2*g*n)/(Omega**3*m**2)  (zero: False)
+   Delta Lambda / (hbar^2/(m E_R)) = -(gamma + 2*x)/(16*x**3)
+S5 -> DIFFERENCE
+   sign[Delta_c2] over x>1, gamma>0: {"sign": "0", "boundary": null, "factors": []}
+   sign[Delta_Lambda] over x>1, gamma>0: {"sign": "-", "boundary": null, "factors": [{"factor": "gamma + 2*x", "exp": 1, "sign_on_domain": 1}, {"factor": "x", "exp": -3, "sign_on_domain": 1}]}
+   spot[Delta_c2] (cross-check only): ['0', '0', '0', '0', '0']
+   spot[Delta_Lambda] (cross-check only): ['-721/46080', '-41081/28697814', '-3525/1024', '-687447/17500', '-2908/151263']
+========================================================================
+VERDICT: BRIDGE CORRECTED (model level)   [0.5 s]
+Statement inside the mean-field Raman-SOC model (delta=0, g_ud=g, x>1, T=0) only; not physical support for Lambda.
