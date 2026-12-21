@@ -1,72 +1,159 @@
-﻿# B4-BEC-Lambda-Bridge
 
-Effective Lambda Generation and Operator-Level Matching in Two-Component Quantum Fluids.
+# B4–BEC–Lambda Bridge
 
-## Research objective
+## Effective Lambda Generation and Operator-Level Matching in Quantum Fluids
 
-This repository investigates whether a two-component quantum fluid can provide a physically consistent analogue or realization of the effective nonlinear correction represented by Lambda in the B4 effective field theory (EFT).
+**Author:** Dimitar Kretski  
+**ORCID:** 0000-0001-5108-2243  
+**Status:** Exploratory research — experimental confirmation pending  
+**Last updated:** 2026-12-21
 
-The central question is whether an effective spatial quartic interaction can be derived from the BEC effective action and consistently matched to the B4 coefficient.
+## 1. Research objective
 
-The project does not assume that such a correspondence exists.
+This project investigates whether physically realizable quantum fluids or mediator-based field theories can reproduce the effective nonlinear operator structure of the B4 two-scalar effective field theory (EFT).
 
-## Main research questions
+A complementary research direction investigates the independent extraction of quartic dispersive corrections:
 
-1. Can an effective coefficient Lambda_eff be derived from explicitly defined BEC coefficients?
-2. Under what field normalization and background conventions can Lambda_eff be compared with the bare B4 parameter Lambda?
-3. Are the cubic and quartic fluctuation operators compatible between the two descriptions?
-4. Can one fixed set of microscopic parameters reproduce a family of B4 backgrounds?
-5. Which results are analytical, numerical, approximate, or inconclusive?
+ω² = c²k²(1 + Λ_disp k²).
 
-## Theoretical components
+The nonlinear B4 coefficient and the dispersive coefficient are distinct quantities. Their physical equivalence is not assumed.
 
-### B4 EFT
+## 2. Research methodology
 
-The working two-field Lagrangian is:
+- Explicit field normalization and dimensional consistency.
+- Analytical derivations and symbolic verification.
+- Operator-level matching.
+- Hamiltonian stability and hyperbolicity tests.
+- Fixed microscopic parameters across backgrounds.
+- Pre-registered numerical experiments.
+- Independent experimental validation.
+- Preservation of negative and inconclusive results.
 
-L = 1/2 w^2 - 1/2 q^2 - Lambda/4 q^4
-  + 1/2 v^2 - 1/2 r^2 - 1/2 m^2 psi^2
-  + p/2 w^2 q^2 - kappa w q v r
-  + s/2 v^2 r^2.
+## 3. Current research status
 
-Definitions:
+| Research direction | Status |
+|---|---|
+| B4 effective field theory | Working formulation established |
+| Scalar mediator matching | Negative results for tested constructions |
+| HeavyScalar operator matching | NO MATCH in tested configurations |
+| Timelike-current Proca candidate | NOT VIABLE within tested scope |
+| Local two-component BEC Stage 2 | NO MATCH — 0/29 targets |
+| Stage 2 positive controls | PASS — 29/29 |
+| Raman-SOC quartic coefficient | Analytically derived |
+| N3 two-band BdG audit | BRIDGE CORRECTED |
+| N4 photon-bound source audit | Completed |
+| Shammass 2012 R0 | NOT TESTABLE |
+| Shammass 2012 R1 | Protocol submitted for consultation |
+| SOC–GP time-delay test | Pre-registered, not executed |
+| B4.12 fundamental consistency | Open |
+| Experimental confirmation of B4 | Not established |
 
-- w = d_t(phi)
-- q = d_x(phi)
-- v = d_t(psi)
-- r = d_x(psi)
-- p = lambda_phi
-- s = lambda_psi
+## 4. Main theoretical results
 
-### BEC model
+### 4.1. BEC Stage 2
 
-The starting point is the two-component Gross-Pitaevskii model, with possible Lee-Huang-Yang (LHY) corrections.
+The tested local two-component BEC family did not reproduce the predefined B4 dispersion targets.
 
-Mean-field and LHY contributions will be kept separate.
+All 29 positive controls passed.
 
-## Research stages
+This negative result applies to the registered model family, parameter domain and matching criteria. It is not a universal exclusion of quantum-fluid realizations of B4.
 
-1. Derive Lambda_eff from explicitly defined BEC coefficients.
-2. Establish field normalization and dimensional consistency.
-3. Compare Lambda_eff with the B4 bare Lambda.
-4. Derive and compare the complete cubic and quartic fluctuation sectors.
-5. Test a family of backgrounds with fixed couplings and a predefined parameter dictionary.
-6. Document limitations and reproducibility.
+### 4.2. Raman spin-orbit-coupled BEC
 
-## Methodological rules
+Raman-SOC condensates provide a physically motivated direction for investigating effective quartic corrections.
 
-- No assumption of a positive matching result.
-- No background-dependent redefinition of fixed microscopic couplings to force agreement.
-- Explicit field normalization and reference frame.
-- Dimensional checks for every matched coefficient.
-- Separate analytical identities from numerical evidence and approximations.
-- Preserve negative and inconclusive results.
+The nonlinear and dispersive sectors must be treated independently.
 
-## Current status
+### 4.3. N3 — Two-band Bogoliubov audit
 
-Repository initialized. The exact definitions of the BEC coefficients A_i and the corresponding Lambda_eff mapping remain to be specified and independently checked.
+The single-band dispersive expression
 
-No BEC-to-B4 operator matching is claimed.
-## UV candidate assessment (exploratory)
-See `docs/UV_ACCEPTANCE_PROTOCOL.md` (criteria T1-T8), `docs/UV_CANDIDATE_ASSESSMENT.md` (evidence table with scope of each verdict) and `docs/SCALAR_MEDIATOR_RESULT.md`.
-Proca is kept as a negative control. No candidate reproduces the B4 operator structure; BEC Stage 2 is deferred. Verdicts are limited to the named constructions.
+Λ_1band = (ξ²/4)(1 + Q)
+
+was corrected using the full two-band Bogoliubov–de Gennes model:
+
+Λ_2band = Λ_1band + ΔΛ
+
+ΔΛ = −ℏ⁴ k_R²(Ω + 2gn)/(m²Ω³).
+
+The sound-speed coefficient remains unchanged.
+
+The correction is strictly negative in the specified admissible model domain. The total dispersive coefficient can have either sign.
+
+This is a model-level mean-field result, not experimental evidence for new physics.
+
+Further assessment of physical validity is required.
+
+### 4.4. N4 — Photon constraints
+
+Published photon dispersion and instability constraints were reviewed with explicit sign conventions.
+
+Photon-sector bounds must not be automatically transferred to the gravitational-wave sector.
+
+These bounds do not constitute a detection of a nonzero Λ.
+
+## 5. Experimental direction
+
+The proposed experimental programme investigates:
+
+- Two-component quantum-fluid dynamics.
+- Phase-sensitive measurements.
+- Counterflow and common-flow configurations.
+- Bogoliubov dispersion reconstruction.
+- Independent estimation of dispersive coefficients.
+- Discrimination between reference models and additional corrections.
+
+Experimental parameters are to be selected jointly with a collaborating laboratory.
+
+No completed laboratory realization of the full B4 model is claimed.
+
+## 6. Independent experimental data: Shammass R1
+
+An independent methodological study is being developed using laboratory dispersion measurements from Shammass et al. (2012).
+
+R0 was concluded as NOT TESTABLE.
+
+R1 is a separate proposed analysis under a pre-analysis protocol.
+
+The protocol has been submitted for scientific consultation. Execution remains pending.
+
+Restricted experimental data will not be published or redistributed.
+
+The R1 study tests a residual-analysis methodology relative to a GPE reference. It does not directly validate B4.
+
+Related repository:
+
+https://github.com/Kretski/residual-first-framework
+
+## 7. Repository structure
+
+- `theory/` — theoretical models and derivations
+- `tests/` — mathematical and computational tests
+- `docs/` — specifications, research notes and reviews
+- `experiments/` — computational experiments
+- `results/` — registered computational results
+- `evidence/` — supporting research documentation
+
+The latest independent extraction map is:
+
+[Lambda Independent Extraction Map v0.6](docs/LAMBDA_INDEPENDENT_EXTRACTION_MAP_v0.6.md)
+
+## 8. Next steps
+
+1. Evaluate the physical validity domain of the corrected two-band dispersion.
+2. Resolve remaining theoretical consistency questions.
+3. Complete methodological and experimental consultation.
+4. Proceed with independent experimental testing under fixed protocols.
+5. Investigate alternative realizations only under separately defined criteria.
+
+## 9. Scientific limitations
+
+- No complete microscopic realization of B4 has been established.
+- No independent experimental confirmation of the proposed B4 correspondence exists.
+- Analogue-system results do not demonstrate quantum gravity.
+- Model-level agreement must be distinguished from physical evidence.
+- Negative results will remain part of the permanent research record.
+
+## 10. License
+
+MIT License. See LICENSE.
